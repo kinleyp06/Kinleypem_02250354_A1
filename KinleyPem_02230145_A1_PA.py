@@ -5,17 +5,17 @@ def perfect_number_sum():
         end = int(input("End number: "))
         total = 0
         for num in range(start, end + 1):
-            sum = 0
+            total_sum = 0
             for i in range(1, num):
                 if num % i == 0:
-                    sum += i
-            if sum == num:
+                    total_sum += i
+            if total_sum == num:
                 total += num
         print(" Sum of perfect numbers:", total)
     except:
          print("Please enter numbers only")
 
-
+       
 # Weight Unit Converter
 def weight_converter():
     try:
@@ -46,14 +46,16 @@ def vowel_counter():
 # Average and Range Finder
 def average_range():
     try:
-        n = int(input("How many numbers: "))
+        n = int(input("How many numbers do you want to enter?: "))
         numbers = []
         for i in range(n):
-            num = float(input(f"Number {i+1}: "))
+            num = float(input(f"Enter Number {i+1}: "))
             numbers.append(num)
-        avg = sum(numbers) / n
-        rng = max(numbers) - min(numbers)
-        print(f"Average: {avg}, Range: {rng}")
+        total = sum(numbers)
+        average = total / n
+        num_range = max(numbers) - min(numbers)
+        print(f"Average: {average}")
+        print(f"Range: {num_range}")
     except:
          print("Please enter numbers only")
 
@@ -72,8 +74,6 @@ def reverse_count():
 #Specific Word Counter 
 def word_count():
     try:   
-        words = ["is", "are", "has", "have"]
-        counts = [0, 0, 0, 0]
         file = open("file.txt", "r")
         data = file.read()
         file.close()
@@ -93,9 +93,9 @@ def word_count():
             elif w == "have":
                     count4 = count4 + 1
         print("is:", count1)
-        print("are", count2)
-        print("has", count3)
-        print("have", count4)   
+        print("are:", count2)
+        print("has:", count3)
+        print("have:", count4)   
     except:
          print("File not found.")
 

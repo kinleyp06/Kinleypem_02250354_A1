@@ -4,7 +4,6 @@ import random
 def guess_game():
    secret = random.randint(1, 100)
    chances = 0
-
    print("I,m thinking of a number between 1 and 100...")
    
    while True:
@@ -60,6 +59,7 @@ def rock_paper_scissors():
       else: 
         print("You lost this round!")
         losses += 1
+        
         
         # PLAY AGAIN?
         play_again = input("Do you want to play again? (y/n): ").lower()
