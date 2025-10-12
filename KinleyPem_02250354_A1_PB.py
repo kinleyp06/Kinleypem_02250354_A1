@@ -85,11 +85,4 @@ while True:
          print("Thank you for playing, Goodbye!")
          break
     else:
-         print("Invalid choice! please enter 1 or 2 or 3.")
-        
-    
-
-
-         
-        
-          
+         print("Invalid choice! please enter 1 or 2 or 3.")   
